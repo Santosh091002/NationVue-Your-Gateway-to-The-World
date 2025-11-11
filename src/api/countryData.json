@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "countryName": "Japan",
+    "population": "125.7 million",
+    "capital": "Tokyo",
+    "interestingFact": "Japan has over 6,800 islands and vending machines for almost everything."
+  },
+  {
+    "id": 2,
+    "countryName": "Canada",
+    "population": "39 million",
+    "capital": "Ottawa",
+    "interestingFact": "Canada has the longest coastline in the world, stretching over 202,000 kilometers."
+  },
+  {
+    "id": 3,
+    "countryName": "India",
+    "population": "1.4 billion",
+    "capital": "New Delhi",
+    "interestingFact": "India is the birthplace of chess, yoga, and the number zero."
+  },
+  {
+    "id": 4,
+    "countryName": "Australia",
+    "population": "26 million",
+    "capital": "Canberra",
+    "interestingFact": "Australia has more kangaroos than humans."
+  },
+  {
+    "id": 5,
+    "countryName": "Brazil",
+    "population": "215 million",
+    "capital": "Brasília",
+    "interestingFact": "Brazil is the only country in South America where Portuguese is the official language."
+  },
+  {
+    "id": 6,
+    "countryName": "Egypt",
+    "population": "111 million",
+    "capital": "Cairo",
+    "interestingFact": "The Great Pyramid of Giza was the tallest man-made structure for nearly 3,800 years."
+  },
+  {
+    "id": 7,
+    "countryName": "France",
+    "population": "68 million",
+    "capital": "Paris",
+    "interestingFact": "The Eiffel Tower was meant to be a temporary structure for the 1889 World’s Fair."
+  },
+  {
+    "id": 8,
+    "countryName": "South Africa",
+    "population": "61 million",
+    "capital": "Pretoria",
+    "interestingFact": "South Africa has three capital cities — Pretoria, Cape Town, and Bloemfontein."
+  },
+  {
+    "id": 9,
+    "countryName": "United States",
+    "population": "336 million",
+    "capital": "Washington, D.C.",
+    "interestingFact": "The United States has no official national language at the federal level."
+  },
+  {
+    "id": 10,
+    "countryName": "Italy",
+    "population": "59 million",
+    "capital": "Rome",
+    "interestingFact": "Italy has more UNESCO World Heritage Sites than any other country in the world."
+  },
+  {
+    "id": 11,
+    "countryName": "China",
+    "population": "1.4 billion",
+    "capital": "Beijing",
+    "interestingFact": "China’s Great Wall is over 21,000 kilometers long."
+  },
+  {
+    "id": 12,
+    "countryName": "Germany",
+    "population": "84 million",
+    "capital": "Berlin",
+    "interestingFact": "Germany is home to over 1,500 different types of sausages."
+  },
+  {
+    "id": 13,
+    "countryName": "Mexico",
+    "population": "129 million",
+    "capital": "Mexico City",
+    "interestingFact": "Mexico introduced chocolate, chilies, and corn to the world."
+  },
+  {
+    "id": 14,
+    "countryName": "United Kingdom",
+    "population": "68 million",
+    "capital": "London",
+    "interestingFact": "Big Ben is not a clock — it's the name of the bell inside the clock tower."
+  },
+  {
+    "id": 15,
+    "countryName": "Russia",
+    "population": "143 million",
+    "capital": "Moscow",
+    "interestingFact": "Russia spans 11 time zones, the most of any country."
+  },
+  {
+    "id": 16,
+    "countryName": "Spain",
+    "population": "48 million",
+    "capital": "Madrid",
+    "interestingFact": "Spain produces more olive oil than any other country in the world."
+  },
+  {
+    "id": 17,
+    "countryName": "South Korea",
+    "population": "52 million",
+    "capital": "Seoul",
+    "interestingFact": "South Korea has the fastest internet speeds in the world."
+  },
+  {
+    "id": 18,
+    "countryName": "Saudi Arabia",
+    "population": "37 million",
+    "capital": "Riyadh",
+    "interestingFact": "Saudi Arabia is home to Mecca, the holiest city in Islam."
+  },
+  {
+    "id": 19,
+    "countryName": "Argentina",
+    "population": "46 million",
+    "capital": "Buenos Aires",
+    "interestingFact": "Argentina invented the dance style known as the Tango."
+  },
+  {
+    "id": 20,
+    "countryName": "Switzerland",
+    "population": "8.9 million",
+    "capital": "Bern",
+    "interestingFact": "Switzerland is famous for its neutrality and has not fought a war since 1815."
+  },
+  {
+    "id": 21,
+    "countryName": "Thailand",
+    "population": "70 million",
+    "capital": "Bangkok",
+    "interestingFact": "Thailand is the only Southeast Asian country never to have been colonized."
+  },
+  {
+    "id": 22,
+    "countryName": "Greece",
+    "population": "10.3 million",
+    "capital": "Athens",
+    "interestingFact": "Greece is the birthplace of democracy and the Olympic Games."
+  },
+  {
+    "id": 23,
+    "countryName": "Turkey",
+    "population": "87 million",
+    "capital": "Ankara",
+    "interestingFact": "Istanbul is the only city in the world located on two continents."
+  },
+  {
+    "id": 24,
+    "countryName": "Nepal",
+    "population": "30 million",
+    "capital": "Kathmandu",
+    "interestingFact": "Nepal is home to eight of the world's ten tallest mountains, including Mount Everest."
+  },
+  {
+    "id": 25,
+    "countryName": "Sweden",
+    "population": "10.6 million",
+    "capital": "Stockholm",
+    "interestingFact": "Sweden recycles nearly 99% of its household waste."
+  },
+  {
+    "id": 26,
+    "countryName": "Norway",
+    "population": "5.6 million",
+    "capital": "Oslo",
+    "interestingFact": "Norway introduced salmon sushi to Japan in the 1980s."
+  },
+  {
+    "id": 27,
+    "countryName": "New Zealand",
+    "population": "5.2 million",
+    "capital": "Wellington",
+    "interestingFact": "New Zealand was the first country to give women the right to vote in 1893."
+  },
+  {
+    "id": 28,
+    "countryName": "Indonesia",
+    "population": "278 million",
+    "capital": "Jakarta",
+    "interestingFact": "Indonesia has over 17,000 islands, making it the world’s largest archipelago."
+  },
+  {
+    "id": 29,
+    "countryName": "Nigeria",
+    "population": "227 million",
+    "capital": "Abuja",
+    "interestingFact": "Nigeria is Africa’s most populous country and has over 500 spoken languages."
+  },
+  {
+    "id": 30,
+    "countryName": "Singapore",
+    "population": "5.9 million",
+    "capital": "Singapore",
+    "interestingFact": "Singapore is one of only three surviving city-states in the world, alongside Monaco and Vatican City."
+  }
+]
